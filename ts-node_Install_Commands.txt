@@ -1,0 +1,9 @@
+
+Install all the 3 commands
+#method1
+
+npm install -D typescript ts-node
+npx tsc --int
+
+#method 2
+npm install -g tsx

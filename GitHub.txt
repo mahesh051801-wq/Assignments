@@ -1,0 +1,28 @@
+GitHub Username: mahesh051801-wq
+
+Github Repository URL: https://github.com/mahesh051801-wq/Assignment1
+
+Remote Origin : git remote add origin https://github.com/mahesh051801-wq/Assignment1.git - pushing code from local to github cloud repository
+
+Bearer-token (Azure): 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
+
+
+GIT STEPS
+==============
+git init
+
+git remote add origin https://github.com/mahesh051801-wq/Assignment1.git
+
+git status
+
+git add javascript-training (filename)   or  git. (refers moving all files to stage)
+
+git add . - all files & folders adding it to stage
+
+git add (copy the relative path of the file) ex: git add javascript-training\assignment1.js
+
+git commit -m "message"
+
+git push origin master
+
+=========================
